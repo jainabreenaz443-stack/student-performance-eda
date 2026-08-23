@@ -62,7 +62,6 @@ Displays correlations between numerical variables in the dataset.
 
 - `eda_analysis.py` – Main Python analysis program
 - `student-mat.csv` – Student performance dataset
-- `eda_analysis_backup.py` – Backup of the original analysis code
 - PNG files – Generated data visualizations
 
 ## ✅ Conclusion
