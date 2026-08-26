@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 # LOAD DATASET
 # ==============================
 
-data = pd.read_csv("student-mat.csv", sep=";")
+data = pd.read_csv("student-mat.csv")
 
 print("========== DATASET OVERVIEW ==========")
 
